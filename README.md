@@ -1,4 +1,4 @@
-<img src="github-banner" alt="Github Banner" width="100%"/>
+<img src="./github-banner.png" alt="Github Banner" width="100%" />
 
 
 # 💫 Sineth Rusira
