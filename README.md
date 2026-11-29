@@ -1,5 +1,6 @@
 <img src="github-banner" alt="Github Banner" width="100%"/>
 
+
 # 💫 Sineth Rusira
 🔭 I’m currently working on scalable full-stack web & mobile apps<br>👯 I’m looking to collaborate on open-source web apps, React/Flutter projects, and UI/UX design systems<br>🤝 I’m looking for help with cloud deployment, DevOps, and system architecture best practices<br>🌱 I’m currently learning advanced Flutter, system scalability, and modern UI/UX patterns<br>💬 Ask me about PHP, JavaScript, Java, React, Flutter, MySQL, Firebase, or Figma<br>⚡ Fun fact: I love turning dark-mode glassmorphism concepts into real, functional apps
 
